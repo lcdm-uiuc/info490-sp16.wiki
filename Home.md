@@ -1,4 +1,4 @@
-# Welcome to the info490-sp15 FAQ page!
+# Welcome to the info490-sp16 FAQ page!
 
 Hi Everyone,
 
