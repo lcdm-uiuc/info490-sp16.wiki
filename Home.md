@@ -28,4 +28,4 @@ If you find yourself asking questions like these:
 
 **One of the code cells in `XXXXX.ipynb` does not work/does not produce the same output. I know how to fix it. You can fix it by doing XXXXX.**
 
-Please consider sending a pull request rather than contacting the instructional staff. If you don't know how to submit a pull request, we've written [a guide on how to do a pull request](https://github.com/UI-DataScience/info490-fa15/blob/master/CONTRIBUTING.md).
+Please consider sending a pull request rather than contacting the instructional staff. If you don't know how to submit a pull request, we've written [a guide on how to do a pull request](https://github.com/UI-DataScience/info490-sp16/blob/master/CONTRIBUTING.md).
