@@ -5,8 +5,7 @@
 A: [Force reload](https://en.wikipedia.org/wiki/Wikipedia:Bypass_your_cache)
 your browser, or select `Running` -> `>_ terminals/1` on the main page.
 
-## Q: I get a `503: Proxy Target Missing` error when I click on `My Server` on
-JupyterHub.
+## Q: I get a `503: Proxy Target Missing` error when I click on `My Server` on JupyterHub.
 
 A: Email the server administrator (Edward).
 
