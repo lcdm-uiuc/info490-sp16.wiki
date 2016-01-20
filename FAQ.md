@@ -7,7 +7,9 @@ your browser, or select `Running` -> `>_ terminals/1` on the main page.
 
 ## Q: I get a `503: Proxy Target Missing` error when I click on `My Server` on JupyterHub.
 
-A: Email the server administrator (Edward).
+A: First, restart your browser if you haven't used the server for a while (or
+use the incognito mode on Chrome broswers). If the problem persists, email the server
+administrator (Edward).
 
 # Python
 
