@@ -1,8 +1,6 @@
 # JupyterHub
 
-## Q: When I use the url
-[https://info490rb.studentspace.cs.illinois.edu](https://info490rb.studentspace.cs.illinois.edu),
-the connection times out and my browser displays `webpage is not available. connection timed out`.
+## Q: When I use the url [https://info490rb.studentspace.cs.illinois.edu](https://info490rb.studentspace.cs.illinois.edu), the connection times out and my browser displays `webpage is not available. connection timed out`.
 
 A: To access this system, you must be on the University network.
 If you wish to work off campus, you must first
