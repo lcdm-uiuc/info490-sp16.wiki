@@ -26,6 +26,15 @@ broswers). If the problem persists, email the server admin. Please state
 clearly in the email if you let your session expire, what the error message
 was, etc.
 
+# Video
+
+## Q: When I click on a video, it says `access denied`. Can you give me access?
+
+A: Videos are hosted on [media space](https://mediaspace.illinois.edu/), and we
+(the instructional staff) do not control students' access to media space.
+Please contact
+[Illinois Media Space Help](https://mediaspace.illinois.edu/help).
+
 # Python
 
 ## Q: Should I use Python 2 or Python 3?
