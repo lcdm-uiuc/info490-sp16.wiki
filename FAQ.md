@@ -35,6 +35,13 @@ A: Videos are hosted on [media space](https://mediaspace.illinois.edu/), and we
 Please contact
 [Illinois Media Space Help](https://mediaspace.illinois.edu/help).
 
+## Q: I watched a video in week &lt;insert week number&gt;, but Moodle shows 0 points. Can you correct this?
+
+A: Videos are hosted on [media space](https://mediaspace.illinois.edu/), and
+media space tracks your viewing. Instructors simply download the viewing
+history from media space, so if you believe there is an error, please contact
+[Illinois Media Space Help](https://mediaspace.illinois.edu/help).
+
 # Python
 
 ## Q: Should I use Python 2 or Python 3?
